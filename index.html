@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>רוטינת בוקר – חיבור למרכז</title>
+  <style>
+    body {
+      font-family: 'Heebo', sans-serif;
+      background-color: #f9fafb;
+      color: #1f2937;
+      margin: 0;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      min-height: 100vh;
+    }
+
+    h1 {
+      font-size: 1.8rem;
+      margin-bottom: 0.5rem;
+      color: #111827;
+    }
+
+    h2 {
+      font-size: 1.2rem;
+      margin-top: 1.5rem;
+      margin-bottom: 0.5rem;
+      color: #2563eb;
+    }
+
+    .routine-container {
+      background-color: #ffffff;
+      border-radius: 16px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+      max-width: 420px;
+      width: 100%;
+      padding: 24px;
+    }
+
+    label {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 1rem;
+      padding: 8px 0;
+      border-bottom: 1px solid #e5e7eb;
+      cursor: pointer;
+    }
+
+    input[type="checkbox"] {
+      width: 20px;
+      height: 20px;
+      accent-color: #2563eb;
+    }
+
+    .intention {
+      margin-top: 1.5rem;
+      font-style: italic;
+      color: #4b5563;
+      border-top: 1px solid #e5e7eb;
+      padding-top: 1rem;
+      text-align: center;
+    }
+
+    .header-icon {
+      font-size: 2rem;
+      color: #2563eb;
+    }
+  </style>
+</head>
+<body>
+  <div class="routine-container">
+    <div class="header-icon">🌅</div>
+    <h1>רוטינת בוקר – 15 דקות שמחזירות אותך למרכז</h1>
+
+    <h2>שלב 1 – התעוררות לגוף (3 דקות)</h2>
+    <label><input type="checkbox"> שטוף פנים במים קרים</label>
+    <label><input type="checkbox"> עמוד זקוף, כתפיים אחורה</label>
+    <label><input type="checkbox"> 10 נשימות עמוקות</label>
+    <label><input type="checkbox"> תרגיל גוף קצר (שכיבות סמיכה / סקוואטים / הליכה במקום)</label>
+
+    <h2>שלב 2 – פוקוס פנימי (4 דקות)</h2>
+    <label><input type="checkbox"> שב בשקט ודמיין את היום שלך</label>
+    <label><input type="checkbox"> שאל את עצמך: איך אני מרגיש הבוקר?</label>
+    <label><input type="checkbox"> שאל את עצמך: מה חשוב לי להוביל היום?</label>
+    <label><input type="checkbox"> כתוב שורה אחת במחברת או בטלפון</label>
+
+    <h2>שלב 3 – החלטה קטנה (3 דקות)</h2>
+    <label><input type="checkbox"> בחר פעולה אחת שאתה מוביל היום</label>
+    <label><input type="checkbox"> כתוב: “היום אני מוביל את ______”</label>
+
+    <h2>שלב 4 – סדר ושליטה במרחב (5 דקות)</h2>
+    <label><input type="checkbox"> סידור שולחן / מיטה / אזור קטן בבית</label>
+    <label><input type="checkbox"> בלי טלפון, בלי הסחות – רק אתה והפעולה</label>
+
+    <div class="intention">
+      לא להיות "גברי", אלא <strong>להוביל את עצמך בביטחון ובשקט.</strong>
+    </div>
+  </div>
+</body>
+</html>
